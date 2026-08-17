@@ -1,0 +1,10 @@
+{
+  "name": "@bimi/demo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@bimi/core": "workspace:*",
+    "zod": "^3.23.8"
+  }
+}
